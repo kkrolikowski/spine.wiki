@@ -10,3 +10,6 @@ The prime goal of Spine is to manage multiple hosts with a single web interface.
 ### Libraries
 Spine-agent requires mysqlclient and libgtop libraries to run. System architecture expects that one host will act as a server for a bunch of other hosts. On such host you need to install LAMP environment.
 ### Hosts configuration
+spine-agent is linked to two additional libraries: libmysqlclient and libgtop. Make sure that they are installed on every spine enabled system. Following details are spread into client and server part.
+#### Client
+#### Server
