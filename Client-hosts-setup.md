@@ -1,1 +1,2 @@
-a
+# Libraries
+spine-agent is linked to two additional libraries: libmysqlclient and libgtop. Make sure that they are installed on every spine enabled system. Following details are spread into client and server part.
