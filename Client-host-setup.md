@@ -18,7 +18,7 @@ sudo systemctl start apache2
 sudo systemctl status apache2
 ```
 ### Additional configuration
-Default apache configuration does not have **authz_groupfile** module enabled. You have to do it manually and restart apache
+Default apache configuration does not have **authz_groupfile** module enabled. You have to do it manually and restart apache. This module is required if you want to have password authentication enabled on your vhosts.
 ```
 sudo a2enmod authz_groupfile
 sudo systemctl restart apache2
