@@ -7,4 +7,13 @@ apt-get install libmysqlclient
 apt-get install libgtop-2.0-10
 ```
 ## Apache setup
+Please ensure that you have apache2 package installed and running. If not, please issue below command:
+```
+sudo apt-get install apache2
+``` 
+Installation scripts should run apache service automatically. If not you can issue these commands to start service and check if it is operational.
+```
+sudo systemctl start apache2
+sudo systemctl status apache2
+```
 # Centos
