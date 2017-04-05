@@ -7,6 +7,7 @@ apt-get install libmysqlclient
 apt-get install libgtop-2.0-10
 ```
 ## Apache setup
+### Installation and running
 Please ensure that you have apache2 package installed and running. If not, please issue below command:
 ```
 sudo apt-get install apache2
@@ -15,5 +16,11 @@ Installation scripts should run apache service automatically. If not you can iss
 ```
 sudo systemctl start apache2
 sudo systemctl status apache2
+```
+### Additional configuration
+Default apache configuration does not have **authz_groupfile** module enabled. You have to do it manually and restart apache
+```
+sudo a2enmod authz_groupfile
+sudo systemctl restart apache2
 ```
 # Centos
