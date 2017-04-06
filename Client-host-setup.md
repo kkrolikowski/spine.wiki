@@ -27,3 +27,12 @@ Please ensure that you have httpd package installed and running. If not, please 
 sudo yum install httpd
 sudo systemctl start httpd
 ```
+### Additional configuration
+If you plan to use **Indexes** Option directive on Centos you have to edit (or remove?) file: **"/etc/httpd/conf.d/welcome.conf"** which contains below fragment
+```
+<LocationMatch "^/+$">
+    Options -Indexes
+    ErrorDocument 403 /.noindex.html
+</LocationMatch>
+```
+This configuration actually disables Indexing in every file included from conf.d subdirectory. Keep in mind, that every apache upgrade restores this file to it's previous form.
