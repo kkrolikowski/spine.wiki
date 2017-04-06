@@ -20,3 +20,10 @@ sudo a2enmod authz_groupfile
 sudo systemctl restart apache2
 ```
 # Centos
+## Apache setup
+### Installation and running
+Please ensure that you have httpd package installed and running. If not, please issue below commands:
+```
+sudo yum install httpd
+sudo systemctl start httpd
+```
