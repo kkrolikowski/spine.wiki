@@ -3,6 +3,7 @@ spine-agent is linked to two additional libraries: libmysqlclient and libgtop. M
 # Spine agent running
 Before you will be able to run an agent binary it's necessary to prepare configuration file.
 ## Configuration file
+Configuration file should be saved in /etc/spine-agent.conf. This path is hardcoded into binary, but if you pick some other path and filename you are able to provide it as the first argument to spine-agent.
 ```
 # Plik konfiguracyjny agenta
 # Nalezy go skopiowac do /etc
