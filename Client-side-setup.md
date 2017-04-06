@@ -27,7 +27,10 @@ dbname=spine
 dbuser=spine
 dbpass=superSecret
 ```
-
+Configuration file is split into three sections: Global, Client and Server which will be covered in details here.
+### Section: Global
+### Section: Client
+### Sectiion: Server
 
 # Ubuntu
 ## Apache setup
