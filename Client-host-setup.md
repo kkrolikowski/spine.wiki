@@ -1,11 +1,7 @@
-# Ubuntu
-## Spine Libraries
-spine-agent is linked to two additional libraries: libmysqlclient and libgtop. Make sure that they are installed on every spine enabled system. Following details are spread into client and server part.
+# Spine Libraries
+spine-agent is linked to two additional libraries: libmysqlclient and libgtop. Make sure that they are installed on every spine enabled system. Libraries installation topic is covered in details in Readme on the project github page.
 
-```
-apt-get install libmysqlclient
-apt-get install libgtop-2.0-10
-```
+# Ubuntu
 ## Apache setup
 ### Installation and running
 Please ensure that you have apache2 package installed and running. If not, please issue below command:
