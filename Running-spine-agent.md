@@ -1,4 +1,4 @@
-# About
+# About spine-agent
 One of the basic foundation of spine-agent is to cover client and server side with just one and the same binary file. Great benefit of this approach is decreased setup overhead. Before running spine-agent on server side it's good to have prepared database first.
 # Configuration file
 Configuration file should be saved in /etc/spine-agent.conf. This path is hardcoded into binary, but if you pick some other path and filename you are able to provide it as the first argument to spine-agent.
