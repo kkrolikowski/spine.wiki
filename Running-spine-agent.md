@@ -40,7 +40,8 @@ Option: **agent_port** is used either on client and server side.
 ## Section: Client
 This section have only one option: **agent_host** which holds server address.
 ## Section: Server
-This section contains database connection parameters.
+This section contains database connection parameters. For security reasons it's good to change below values to more secure especially database password.
+
 | Option | Description | Default |
 |:-------|:------------|:--------|
 | dbhost | Database host | localhost |
