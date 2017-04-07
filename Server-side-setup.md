@@ -6,7 +6,9 @@ mysql> GRANT all on spine.* to 'spine'@'localhost' identified by 'superSecret'
 mysql> flush privileges;
 shell> mysql -u root -D spine < spine-db.sql
 ```
-# Web interface installation
+# Web interface
+# Requirements
+## Installation
 Web application is in spine-web directory. Copy its contents to desired directory on the server. This setup can be similar to the following example listing.
 ```
 sudo cp -a spine-web/* /var/www/spine.local/htdocs/
