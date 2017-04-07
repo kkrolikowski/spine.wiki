@@ -1,4 +1,5 @@
 # Table of contents
+## Home
 * [About](#about)
   * [Supported systems](#supported-systems)
 * [Architecture](#architecture)
