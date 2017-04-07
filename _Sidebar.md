@@ -5,3 +5,4 @@
 * [Architecture](https://github.com/kkrolikowski/spine/wiki#architecture)
 * [Libraries](https://github.com/kkrolikowski/spine/wiki#libraries)
 ## Client side setup
+* [Spine libraries](https://github.com/kkrolikowski/spine/wiki/Client-side-setup#spine-libraries)
