@@ -16,7 +16,7 @@
     * [Additional configuration](https://github.com/kkrolikowski/spine/wiki/Client-side-setup#additional-configuration-1)
 ## Server side setup
 * [Database preparation](https://github.com/kkrolikowski/spine/wiki/Server-side-setup#database-preparation)
-* [Web interface](https://github.com/kkrolikowski/spine/wiki/Server-side-setup#database-preparation)
+* [Web interface](https://github.com/kkrolikowski/spine/wiki/Server-side-setup#web-interface)
   * [Requirements](https://github.com/kkrolikowski/spine/wiki/Server-side-setup#requirements)
   * [Installation](https://github.com/kkrolikowski/spine/wiki/Server-side-setup#installation)
   * [Configuration](https://github.com/kkrolikowski/spine/wiki/Server-side-setup#configuration)
