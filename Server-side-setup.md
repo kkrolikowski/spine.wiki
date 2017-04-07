@@ -15,3 +15,14 @@ sudo mkdir /var/www/spine.local/htodcs/data
 sudo chown www-data:www-data /var/www/spine.local/htdocs/templates_c
 sudo chown www-data:www-data /var/www/spine.local/htdocs/data
 ```
+## Configuration
+Web interface have simple configuration file: include/config.php which contains database connection data and path to PHP Smarty library.
+```php
+<?php
+  define('DBHOST', 'localhost');
+  define('DBNAME', 'spine');
+  define('DBUSER', 'spine');
+  define('DBPASS', 'superSecret');
+  define('SMARTY_LIB', '/usr/share/php/smarty3/Smarty.class.php');
+?>
+```
