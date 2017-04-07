@@ -16,3 +16,4 @@
     * [Additional configuration](https://github.com/kkrolikowski/spine/wiki/Client-side-setup#additional-configuration-1)
 ## Running spine-agent
 * [About spine-agent](https://github.com/kkrolikowski/spine/wiki/Running-spine-agent#about-spine-agent)
+* [Configuration file](https://github.com/kkrolikowski/spine/wiki/Running-spine-agent#configuration-file)
