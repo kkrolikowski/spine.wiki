@@ -37,3 +37,4 @@ Web interface have simple configuration file: include/config.php which contains 
   define('SMARTY_LIB', '/usr/share/php/smarty3/Smarty.class.php');
 ?>
 ```
+Smarty library path may vary on particular systems.
