@@ -1,2 +1,2 @@
 # Table of contents
-* [About](#About)
+* [About](#about)
