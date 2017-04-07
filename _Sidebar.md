@@ -7,3 +7,5 @@
 ## Client side setup
 * [Spine Libraries](https://github.com/kkrolikowski/spine/wiki/Client-side-setup#spine-libraries)
 * [Ubuntu](https://github.com/kkrolikowski/spine/wiki/Client-side-setup#ubuntu)
+  * [Apache Setup](https://github.com/kkrolikowski/spine/wiki/Client-side-setup#apache-setup)
+    * [Installation and running](https://github.com/kkrolikowski/spine/wiki/Client-side-setup#apache-setup)
