@@ -9,5 +9,9 @@ shell> mysql -u root -D spine < spine-db.sql
 # Web interface installation
 Web application is in spine-web directory. Copy its contents to desired directory on the server. This setup can be similar to the following example listing.
 ```
-
+sudo cp -a spine-web/* /var/www/spine.local/htdocs/
+sudo mkdir /var/www/spine.local/htdocs/templates_c
+sudo mkdir /var/www/spine.local/htodcs/data
+sudo chown www-data:www-data /var/www/spine.local/htdocs/templates_c
+sudo chown www-data:www-data /var/www/spine.local/htdocs/data
 ```
