@@ -17,3 +17,6 @@
 ## Running spine-agent
 * [About spine-agent](https://github.com/kkrolikowski/spine/wiki/Running-spine-agent#about-spine-agent)
 * [Configuration file](https://github.com/kkrolikowski/spine/wiki/Running-spine-agent#configuration-file)
+  * [Section: Global](https://github.com/kkrolikowski/spine/wiki/Running-spine-agent#section-global)
+  * [Section: Client](https://github.com/kkrolikowski/spine/wiki/Running-spine-agent#section-client)
+  * [Section: Server](https://github.com/kkrolikowski/spine/wiki/Running-spine-agent#section-server)
