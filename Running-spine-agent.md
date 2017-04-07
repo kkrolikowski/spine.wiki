@@ -27,10 +27,16 @@ dbpass=superSecret
 ```
 Configuration file is split into three sections: Global, Client and Server which will be covered in details here.
 ## Section: Global
+All options below are common to server and client.
+
 | Option | Description | Default |
 |:-------|:------------|:--------|
 | mode   | This option determines how spine agent should work. In client mode or server mode. | client |
 | agent_port | Communication port | 2016 |
 | log | Path to agent logfile | /var/log/spine-agent.log |
+⚠️ **WARNING** Despite the agent_port option i don't recommend to change default setting. Spine-agent code contains 2016 port hardcoded in one function. I'll fix it soon. ||
+
+Option: agent_port is used either on client and server side.
 ## Section: Client
+This section have only one option: **agent_host**
 ## Sectiion: Server
