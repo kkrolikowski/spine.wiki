@@ -8,6 +8,15 @@ shell> mysql -u root -D spine < spine-db.sql
 ```
 # Web interface
 ## Requirements
+Backend side of web interface is written in PHP with Smarty templates. It uses MySQL as database server. Following packages are required:
+* php5-mysql
+* php-pear
+
+Package names may vary on particular systems. Web interface also maintains mail notifications. It uses NET_SMTP library to connect to mail server. You can install it using following listing.
+```
+sudo pear install mail
+sudo pear install Net_SMTP
+```
 ## Installation
 Web application is in spine-web directory. Copy its contents to desired directory on the server. This setup can be similar to the following example listing.
 ```
