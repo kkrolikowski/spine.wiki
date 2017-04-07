@@ -1,4 +1,4 @@
-# Table of contents
+# 📖 Table of contents
 ## Home
 * [About](https://github.com/kkrolikowski/spine/wiki#spine)
   * [Supported systems](https://github.com/kkrolikowski/spine/wiki#supported-systems)
