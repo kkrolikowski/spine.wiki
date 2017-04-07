@@ -6,3 +6,4 @@ mysql> GRANT all on spine.* to 'spine'@'localhost' identified by 'superSecret'
 mysql> flush privileges;
 shell> mysql -u root -D spine < spine-db.sql
 ```
+# Web interface installation
