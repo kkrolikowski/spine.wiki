@@ -16,6 +16,7 @@
     * [Additional configuration](https://github.com/kkrolikowski/spine/wiki/Client-side-setup#additional-configuration-1)
 ## Server side setup
 * [Database preparation](https://github.com/kkrolikowski/spine/wiki/Server-side-setup#database-preparation)
+* [Web interface](https://github.com/kkrolikowski/spine/wiki/Server-side-setup#database-preparation)
 ## Running spine-agent
 * [About spine-agent](https://github.com/kkrolikowski/spine/wiki/Running-spine-agent#about-spine-agent)
 * [Configuration file](https://github.com/kkrolikowski/spine/wiki/Running-spine-agent#configuration-file)
