@@ -10,4 +10,4 @@
   * [Apache setup](https://github.com/kkrolikowski/spine/wiki/Client-side-setup#apache-setup)
     * [Installation and running](https://github.com/kkrolikowski/spine/wiki/Client-side-setup#installation-and-running)
     * [Additional configuration](https://github.com/kkrolikowski/spine/wiki/Client-side-setup#additional-configuration)
-  [Centos](https://github.com/kkrolikowski/spine/wiki/Client-side-setup#centos)
+  * [Centos](https://github.com/kkrolikowski/spine/wiki/Client-side-setup#centos)
