@@ -1,7 +1,7 @@
 # Table of contents
 ## Home
-* [About](#about)
-  * [Supported systems](#supported-systems)
-* [Architecture](#architecture)
-* [Libraries](#libraries)
+* [About](https://github.com/kkrolikowski/spine/wiki#spine)
+  * [Supported systems](https://github.com/kkrolikowski/spine/wiki#supported-systems)
+* [Architecture](https://github.com/kkrolikowski/spine/wiki#architecture)
+* [Libraries](https://github.com/kkrolikowski/spine/wiki#libraries)
 ## Client side setup
