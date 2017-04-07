@@ -1,2 +1,31 @@
 # About
 One of the basic foundation of spine-agent is to cover client and server side with just one and the same binary file. Great benefit of this approach is decreased setup overhead.
+# Configuration file
+Configuration file should be saved in /etc/spine-agent.conf. This path is hardcoded into binary, but if you pick some other path and filename you are able to provide it as the first argument to spine-agent.
+```
+# Plik konfiguracyjny agenta
+# Nalezy go skopiowac do /etc
+#
+##### Global ########
+# Tryb pracy: clinet/server
+mode=client
+# Port na ktorym dziala client i serwer
+agent_port=2016
+# Sciezka do pliku z logami
+log=/var/log/spine-agent.log
+#
+##### Client ########
+# Host na ktorym dziala serwer (client only)
+agent_host=demo-server-ubuntu.lan
+#
+##### Server ########
+# Namiary na baze danych (server only)
+dbhost=localhost
+dbname=spine
+dbuser=spine
+dbpass=superSecret
+```
+Configuration file is split into three sections: Global, Client and Server which will be covered in details here.
+## Section: Global
+## Section: Client
+## Sectiion: Server
