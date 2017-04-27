@@ -5,7 +5,7 @@ spine-agent is linked to two additional libraries: libmysqlclient and libgtop. M
 ### Installation and running
 Please ensure that you have apache2 package installed and running. If not, please issue below command:
 ```
-sudo apt-get install apache2
+sudo apt-get install apache2 libapache2-mpm-itk
 ``` 
 Installation scripts should run apache service automatically. If not you can issue these commands to start service and check if it is operational.
 ```
