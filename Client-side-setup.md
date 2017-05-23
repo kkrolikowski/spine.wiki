@@ -26,6 +26,12 @@ Please ensure that you have httpd package installed and running. If not, please 
 sudo yum install httpd
 sudo systemctl start httpd
 ```
+Before installing httpd-itk module you have to install epel-release package first.
+```
+sudo yum install epel-release
+sudo yum install httpd-itk
+```
+
 ### Additional configuration
 If you plan to use **Indexes** Option directive on Centos you have to edit (or remove?) file: **"/etc/httpd/conf.d/welcome.conf"** which contains below fragment
 ```
