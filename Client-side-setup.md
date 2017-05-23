@@ -18,6 +18,9 @@ Default apache configuration does not have **authz_groupfile** module enabled. Y
 sudo a2enmod authz_groupfile
 sudo systemctl restart apache2
 ```
+## MySQL setup
+### Installation and running
+
 # Centos
 ## Apache setup
 ### Installation and running
@@ -41,3 +44,5 @@ If you plan to use **Indexes** Option directive on Centos you have to edit (or r
 </LocationMatch>
 ```
 This configuration actually disables Indexing in every file included from conf.d subdirectory. Keep in mind, that every apache upgrade restores this file to it's previous form.
+## MySQL setup
+### Installation and running
