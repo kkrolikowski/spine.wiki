@@ -20,6 +20,11 @@ sudo systemctl restart apache2
 ```
 ## MySQL setup
 ### Installation and running
+To install MySQL server just type:
+```
+sudo apt-get install mysql-server
+```
+Installation scripts will ask you to type password several times. It will be a password for root mysql accunt. Leave it blank. When installation process will end please be sure, that mysql service is up and running.
 
 # Centos
 ## Apache setup
