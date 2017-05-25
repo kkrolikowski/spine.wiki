@@ -51,3 +51,12 @@ If you plan to use **Indexes** Option directive on Centos you have to edit (or r
 This configuration actually disables Indexing in every file included from conf.d subdirectory. Keep in mind, that every apache upgrade restores this file to it's previous form.
 ## MySQL setup
 ### Installation and running
+To install MySQL service on Centos 7 you have to install mariadb-server package.
+```
+sudo yum -y install mariadb-server
+```
+When installation process will end you have to manually start a service and ensure its automatic startup.
+```
+sudo systemctl start mariadb
+sudo systemctl enable mariadb
+```
