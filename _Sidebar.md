@@ -14,6 +14,7 @@
   * [Apache setup](https://github.com/kkrolikowski/spine/wiki/Client-side-setup#apache-setup-1)
     * [Installation and running](https://github.com/kkrolikowski/spine/wiki/Client-side-setup#installation-and-running-1)
     * [Additional configuration](https://github.com/kkrolikowski/spine/wiki/Client-side-setup#additional-configuration-1)
+  * [MySQL Setup](https://github.com/kkrolikowski/spine/wiki/Client-side-setup#mysql-setup-1) 
 ## Server side setup
 * [Database preparation](https://github.com/kkrolikowski/spine/wiki/Server-side-setup#database-preparation)
 * [Web interface](https://github.com/kkrolikowski/spine/wiki/Server-side-setup#web-interface)
